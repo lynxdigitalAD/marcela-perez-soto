@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&family=Rye&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/leaflet/leaflet.css">
     <link rel="stylesheet" href="styles.css?v=20261104-leaflet-osm-v2">
-    <link rel="stylesheet" href="recuerdos-marcela.css">
+    <link rel="stylesheet" href="recuerdos-marcela.css?v=20261208-album-cerrado">
     <script src="separadores.js?v=20261104-image-load" defer></script>
     <script src="apertura.js?v=20261104-scroll-map-no-jumps" defer></script>
     <script src="cuenta-regresiva.js?v=20261104-mobile-resume" defer></script>
@@ -290,7 +290,7 @@
 
         <section class="invitation-section memories-section" id="comparte-tus-momentos" aria-labelledby="memoriesTitle" tabindex="-1">
           <div class="memories__artboard">
-            <picture class="invitation-artwork">
+            <picture class="invitation-artwork memories__background-art" aria-hidden="true">
               <source
                 srcset="assets/comparte-momentos-marcela-fast-480w.webp 480w, assets/comparte-momentos-marcela-fast-768w.webp 768w, assets/comparte-momentos-marcela-fast.webp 1024w"
                 sizes="(min-width: 900px) 585px, (min-width: 700px) 780px, 100vw"
@@ -301,13 +301,18 @@
                 src="assets/comparte-momentos-marcela.png"
                 width="1024"
                 height="1536"
-                alt="Comparte tus momentos. Ayúdanos a guardar los recuerdos de este día tan especial. Comparte una foto. Toma una foto o selecciona una de tu galería. Nuestros Recuerdos."
+                alt=""
                 loading="lazy"
                 decoding="async"
               >
             </picture>
-            <h2 class="memories__visually-hidden" id="memoriesTitle">Comparte tus momentos</h2>
-            <a class="memories__album-link" href="recuerdos.html?v=20261104-image-format-fallback#galeria" aria-label="Ver nuestros recuerdos compartidos"></a>
+            <div class="memories__closed">
+              <img class="memories__closed-emblem" src="assets/iconos-marcela-marfil/footer-herradura.webp" width="96" height="96" alt="" aria-hidden="true" decoding="async">
+              <h2 id="memoriesTitle">Recuerdos compartidos</h2>
+              <span class="memories__closed-divider" aria-hidden="true">✦</span>
+              <p>El periodo para compartir fotos y videos de esta celebración ha finalizado.</p>
+              <p>Si deseas recibir o compartir algún recuerdo del evento, comunícate directamente con el anfitrión.</p>
+            </div>
           </div>
         </section>
       </div>
